@@ -1,0 +1,7 @@
+*.json
+*.env
+.env*
+*.pem
+*.key
+*.sqlite
+*.sql
